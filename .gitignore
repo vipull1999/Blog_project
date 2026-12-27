@@ -1,0 +1,6 @@
+# Local runtime logs
+**/*-run.out.log
+**/*-run.err.log
+
+# Local configuration: contains machine-specific database credentials
+blog/src/main/resources/application.properties
